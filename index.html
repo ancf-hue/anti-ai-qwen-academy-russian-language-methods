@@ -1,0 +1,2009 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по русскому языку</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по русскому языку для учителей по преподаванию учебных предметов в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 96px;
+    }
+
+    .section-head {
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+
+    .btn:hover {
+      background: #f5f5f5;
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      background: #f5f5f5;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .template {
+      border: 1px dashed #000000;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #ffffff;
+      margin: 14px 0;
+      break-inside: avoid;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .scheme-svg .bold {
+      font-weight: 900;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #f5f5f5;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 13px;
+      }
+
+      .topbar {
+        align-items: flex-start;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout,
+      .template {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="Логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="Запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по русскому языку • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="Основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#subject">предмет</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#textbook">учебник</a>
+        <a href="#problems">проблемы</a>
+        <a href="#norms">нормы</a>
+        <a href="#orthography">орфография</a>
+        <a href="#text">текст</a>
+        <a href="#essay">сочинение</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по русскому языку</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебных предметов в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, перевести неосознаваемое
+          языковое знание в предметное умение, усилить работу с учебником и текстом,
+          выстроить системную подготовку к сочинению и не подменять обучение языку
+          механической тренировкой тестовых заданий.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">Печать / PDF</button>
+          <a class="btn" href="#checklist">Чек-лист учителя</a>
+          <a class="btn" href="#essay">Алгоритм сочинения</a>
+          <a class="btn" href="#support">Поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="Краткая информация о документе">
+        <h3>Быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>12</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>3</strong>
+            <span>визуальные схемы</span>
+          </div>
+          <div class="metric">
+            <strong>18</strong>
+            <span>пунктов чек-листа</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: методические рекомендации Р.А. Дощинского, С.Л. Иванова, И.П. Цыбулько, 2023 г.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. Зачем нужен проект</h2>
+      <p>
+        Частыми причинами учебной неуспешности являются слабая сформированность метапредметных умений
+        и существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        По русскому языку низкие результаты часто связаны не только с незнанием правил,
+        но и с тем, что обучающиеся владеют языком неосознанно. Ученик умеет говорить
+        и понимать устную речь, но не может объяснить, почему выбрано то или иное написание,
+        форма слова или знак препинания.
+      </p>
+      <p>
+        Проект помогает учителю выстроить адресную работу: диагностировать причину трудности,
+        перевести неосознаваемое языковое чутьё в осознанное умение, усилить работу
+        с учебно-научным текстом, развивать речемыслительные действия и системно готовить
+        к написанию сочинения.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> ученик должен испытывать успех, видеть свои достижения
+          и получать понятный путь ликвидации пробелов.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Почему ты так думаешь?»,
+          но и <strong>«Как ты это узнал?»</strong>
+        </p>
+      </div>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>Схема: от языкового чутья к умению</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 190" role="img" aria-label="Схема перевода неосознаваемого знания в проверяемое умение">
+            <rect x="20" y="65" width="145" height="60"></rect>
+            <text x="92" y="90" text-anchor="middle">языковое</text>
+            <text x="92" y="108" text-anchor="middle">чутьё</text>
+
+            <line x1="165" y1="95" x2="215" y2="95"></line>
+            <polygon points="215,95 205,90 205,100"></polygon>
+
+            <rect x="220" y="65" width="145" height="60"></rect>
+            <text x="292" y="90" text-anchor="middle">лингвистическое</text>
+            <text x="292" y="108" text-anchor="middle">понятие</text>
+
+            <line x1="365" y1="95" x2="415" y2="95"></line>
+            <polygon points="415,95 405,90 405,100"></polygon>
+
+            <rect x="420" y="65" width="145" height="60"></rect>
+            <text x="492" y="90" text-anchor="middle">алгоритм</text>
+            <text x="492" y="108" text-anchor="middle">действия</text>
+
+            <line x1="565" y1="95" x2="615" y2="95"></line>
+            <polygon points="615,95 605,90 605,100"></polygon>
+
+            <rect x="620" y="65" width="120" height="60"></rect>
+            <text x="680" y="90" text-anchor="middle">проверка</text>
+            <text x="680" y="108" text-anchor="middle">в тексте</text>
+
+            <text class="small" x="20" y="35">Вопрос учителя: «Как ты это узнал?»</text>
+            <text class="small" x="20" y="165">Результат: ученик понимает не только ответ, но и способ его получения.</text>
+          </svg>
+        </article>
+      </div>
+    </section>
+
+    <section id="subject">
+      <h2>2. Особенности предмета «Русский язык»</h2>
+      <p>
+        Специфика предмета состоит в его особой теоретико-практической направленности.
+        Обучающиеся с детства владеют языком: умеют говорить на родном языке и понимать устную речь.
+        Однако это знание чаще всего неосознаваемо. Для развития речи на более высоком уровне
+        нужны осознанные знания, опосредованные лингвистическими понятиями.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">неосознаваемое знание</span>
+          <h3>От интуиции к правилу</h3>
+          <p>
+            Ученик может «слышать» правильнее, чем объяснять. Задача учителя — помочь ему
+            назвать явление, понять его функцию и применить в собственной речи.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">текстоцентризм</span>
+          <h3>Язык в тексте</h3>
+          <p>
+            Языковые средства нужно рассматривать не изолированно, а в связи с задачей
+            порождения и анализа текста. Орфография, пунктуация, лексика и грамматика
+            работают вместе.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">комплексный подход</span>
+          <h3>Одна орфограмма — много знаний</h3>
+          <p>
+            Для выбора написания часто нужны орфоэпия, морфемика, морфология, лексика
+            и словообразование. Нельзя сводить работу только к заучиванию правила.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">учебник</span>
+          <h3>Ресурс, а не декорация</h3>
+          <p>
+            Современные учебники содержат богатый языковой материал, но в практике он
+            используется не полностью. Нужно специально учить работать с учебно-научным текстом.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">речевой режим</span>
+          <h3>Единая норма в школе</h3>
+            <p>
+              Овладение нормами — длительный процесс. Он требует систематической работы
+              не только на уроках русского языка, но и в других предметах.
+            </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">подготовка</span>
+          <h3>Не натаскивание</h3>
+          <p>
+            Смещение акцентов с обучения языку на подготовку к экзамену приводит к тому,
+            что ученики учатся угадывать ответы, но не умеют грамотно писать и говорить.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>3. Диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает в классе
+        или у конкретного ученика. По итогам диагностики складывается содержательная картина
+        проблем, которая берётся за основу адресной корректировки методики работы учителя
+        и образовательных программ.
+      </p>
+
+      <table>
+        <caption>Карта диагностики по русскому языку</caption>
+        <thead>
+          <tr>
+            <th>Признак проблемы</th>
+            <th>Что проверять</th>
+            <th>Первый шаг учителя</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Слабые читательские навыки и информационная грамотность</td>
+            <td>
+              Умение найти главную мысль, выделить абзацы, определить тему, пересказать,
+              ответить на вопрос по тексту, понять инструкцию задания.
+            </td>
+            <td>
+              Больше работать с учебником, детально разбирать формулировки заданий,
+              учить прогнозировать содержание текста.
+            </td>
+          </tr>
+          <tr>
+            <td>Слабая самоорганизация, самоконтроль, самокоррекция</td>
+            <td>
+              Умение планировать действие, проверять результат, исправлять ошибку без подсказки,
+              соблюдать последовательность работы над текстом.
+            </td>
+            <td>
+              Вводить последовательные требования к учебной деятельности и точечную проверку
+              результатов.
+            </td>
+          </tr>
+          <tr>
+            <td>Непрочные теоретические знания</td>
+            <td>
+              Понимание частей речи, членов предложения, морфем, типов текста, стилей,
+              средств выразительности, условий выбора орфограмм и пунктограмм.
+            </td>
+            <td>
+              Организовать работу с параграфом учебника: термин, пример, контрастный пример,
+              применение в тексте.
+            </td>
+          </tr>
+          <tr>
+            <td>Конкретные предметные пробелы</td>
+            <td>
+              Орфоэпия, лексика, грамматика, орфография, пунктуация, речеведение, сочинение.
+            </td>
+            <td>
+              Давать индивидуальные задания на повторение, возвращаться к ранее изученному
+              при объяснении нового.
+            </td>
+          </tr>
+          <tr>
+            <td>Массовые одинаковые пробелы в классе</td>
+            <td>
+              Одни и те же ошибки у значительной части обучающихся.
+            </td>
+            <td>
+              Корректировать рабочую программу вплоть до компенсирующего уровня.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="textbook">
+      <h2>4. Работа с учебником и учебно-научным текстом</h2>
+      <p>
+        Традиционно низкие результаты участники экзамена показывают в случае непрочных
+        теоретических знаний. Поэтому значимой становится эффективная организация работы
+        с теоретическим материалом параграфа учебника.
+      </p>
+      <p>
+        Учебные задачи, направленные на развитие умения работать с учебно-научным текстом:
+      </p>
+
+      <table>
+        <caption>Задачи работы с учебным текстом</caption>
+        <thead>
+          <tr>
+            <th>Задача</th>
+            <th>Что делает ученик</th>
+            <th>Пример учебного действия</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Познакомиться с речеведческими понятиями</td>
+            <td>
+              Понять стиль, тип речи, текст и его признаки, структуру текста различного
+              типового значения.
+            </td>
+            <td>
+              Соотнести определение из учебника с примером и контрпримером.
+            </td>
+          </tr>
+          <tr>
+            <td>Развивать коммуникативно-речевые умения</td>
+            <td>
+              Определять тему, основную мысль, количество абзацев, выделять опорные слова,
+              составлять простой план.
+            </td>
+            <td>
+              Разбить текст на смысловые части и озаглавить каждую.
+            </td>
+          </tr>
+          <tr>
+            <td>Развивать механизмы понимания</td>
+            <td>
+              Прогнозировать содержание, сличать варианты, удерживать информацию,
+              восстанавливать логико-смысловые связи.
+            </td>
+            <td>
+              По заголовку предположить тему, затем проверить по тексту.
+            </td>
+          </tr>
+          <tr>
+            <td>Использовать язык как средство текста</td>
+            <td>
+              Отбирать языковые средства в зависимости от темы, цели, адресата и ситуации общения.
+            </td>
+            <td>
+              Найти в тексте вводные слова и определить их роль.
+            </td>
+          </tr>
+          <tr>
+            <td>Редактировать и создавать текст</td>
+            <td>
+              Исправлять речевые ошибки, избегать штампов, формулировать собственное высказывание.
+            </td>
+            <td>
+              Переписать предложение, устранив тавтологию или плеоназм.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Практический приём:</strong> после чтения параграфа ученик должен не пересказать
+          правило, а выполнить цепочку: термин → пример → признак → исключение → применение в тексте.
+        </p>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>5. Типичные проблемы по русскому языку</h2>
+      <p>
+        Анализ подготовки обучающихся, балансирующих на грани минимального балла, показывает,
+        что самые трудные зоны — орфоэпия, лексика, грамматика, орфография, пунктуация,
+        речеведение и написание сочинения.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">орфоэпия</span>
+          <h3>Звук и буква</h3>
+          <p>
+            Учащиеся часто путают звуки и буквы, анализируют письменную оболочку слова вместо
+            устной нормы.
+          </p>
+          <p>
+            Пример: считают нормативным <em>позвОним</em>, хотя правильно <em>позвонИм</em>.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">лексика</span>
+          <h3>Значение и сочетаемость</h3>
+          <p>
+            Узкий словарный запас, незнание лексического значения, нарушение сочетаемости,
+            смешение паронимов, невыделение фразеологизмов.
+          </p>
+          <p>
+            Примеры: <em>предоставить / представить</em>, <em>жить одним днём</em>
+            в несвойственном контексте.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">грамматика</span>
+          <h3>Морфология и синтаксис</h3>
+          <p>
+            Слабые знания морфологии и синтаксиса: ошибочные формы слов, нарушение согласования,
+            управления, построения предложений с деепричастным и причастным оборотами.
+          </p>
+          <p>
+            Примеры: <em>ехать — поезжайте</em>, <em>блюдец</em>,
+            <em>все, кто бывал..., видели</em>.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">орфография</span>
+          <h3>Морфемный принцип</h3>
+          <p>
+            Низкий уровень базовых умений: корень, приставка, суффикс, окончание, НЕ / НИ, Н / НН,
+            личные окончания глаголов, суффиксы причастий и деепричастий.
+          </p>
+          <p>
+            Требуется не заучивание правил, а понимание морфемного и словообразовательного состава слова.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">пунктуация</span>
+          <h3>Синтаксический анализ</h3>
+          <p>
+            Ошибки возникают из-за неверного синтаксического анализа: не определены грамматические основы,
+            границы частей сложного предложения, однородные члены, обособленные конструкции.
+          </p>
+          <p>
+            Важно учить находить основы, союзы и границы частей предложения.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">текст и сочинение</span>
+          <h3>Речеведческая база</h3>
+          <p>
+            Трудности с формулированием проблемы, комментарием, позицией автора, абзацным членением,
+            логичными переходами и соблюдением речевых норм.
+          </p>
+          <p>
+            Ноль баллов по критерию К1 может повлечь потерю баллов по всем содержательным критериям.
+          </p>
+        </article>
+      </div>
+
+      <h3>Зоны повышенного риска</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Содержательная линия</th>
+            <th>Что вызывает трудности</th>
+            <th>Что усиливать</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Логико-смысловые отношения в тексте</td>
+            <td>
+              Ученики не видят связь между предложениями, подбирают не то слово или союз,
+              нарушают цельность высказывания.
+            </td>
+            <td>
+              Работать с микротекстами и макротекстами: вопрос → связь → средство связи → проверка смысла.
+            </td>
+          </tr>
+          <tr>
+            <td>Лексические нормы</td>
+            <td>
+              Смешение паронимов, нарушение сочетаемости, незнание фразеологизмов,
+              узкий словарный запас.
+            </td>
+            <td>
+              Системная словарная работа: паронимы, синонимы, антонимы, фразеологизмы, контекст.
+            </td>
+          </tr>
+          <tr>
+            <td>Морфологические и синтаксические нормы</td>
+            <td>
+              Ошибочные формы слов, нарушение согласования, управления, ошибки
+              в причастных и деепричастных оборотах.
+            </td>
+            <td>
+              Опорные схемы частей речи, тренинг «исправь предложение», анализ готовых ошибок.
+            </td>
+          </tr>
+          <tr>
+            <td>Орфография</td>
+            <td>
+              Незнание морфемного состава, условий выбора гласных, приставок, суффиксов,
+              окончаний, НЕ / НИ, Н / НН.
+            </td>
+            <td>
+              Комплексный алгоритм: часть речи → морфема → ударение → правило → проверка.
+            </td>
+          </tr>
+          <tr>
+            <td>Пунктуация</td>
+            <td>
+              Неумение найти грамматическую основу, определить тип сказуемого, границу части
+              сложного предложения, обособленные конструкции.
+            </td>
+            <td>
+              Синтаксический разбор перед постановкой знаков, схемы предложений.
+            </td>
+          </tr>
+          <tr>
+            <td>Сочинение</td>
+            <td>
+              Подмена комментария пересказом, отсутствие позиции автора, слабые аргументы,
+              логические разрывы, речевые штампы.
+            </td>
+            <td>
+              Поэлементное обучение: проблема, комментарий, связь примеров, позиция, аргумент, вывод.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="norms">
+      <h2>6. Работа с нормами языка</h2>
+      <p>
+        Слабые результаты по заданиям на нормы показывают, что учащиеся часто знают правило формально,
+        но не умеют применять его в собственной речи. Поэтому нужна комплексная работа: лексика,
+        грамматика, орфография, пунктуация и текст должны отрабатываться вместе.
+      </p>
+
+      <h3>Типичные речевые ошибки</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Вид ошибки</th>
+            <th>Пример</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Употребление слова или фразеологизма в несвойственном значении</td>
+            <td>Он упал навзничь и уткнулся лицом в землю.</td>
+          </tr>
+          <tr>
+            <td>Смешение паронимов</td>
+            <td>Были приняты эффектные меры. / Образование представит возможности.</td>
+          </tr>
+          <tr>
+            <td>Нарушение лексической сочетаемости</td>
+            <td>Автор увеличивает впечатление. / Мысль развивается на продолжении текста.</td>
+          </tr>
+          <tr>
+            <td>Неправильное употребление фразеологизма</td>
+            <td>Довёл собеседника до белого колена.</td>
+          </tr>
+          <tr>
+            <td>Неоправданное повторение слова</td>
+            <td>Герой не задумывается над поступком. Герой даже не понимает...</td>
+          </tr>
+          <tr>
+            <td>Тавтология</td>
+            <td>В этом рассказе рассказывается о событиях.</td>
+          </tr>
+          <tr>
+            <td>Плеоназм</td>
+            <td>Молодой юноша. / Красоту пейзажа автор передаёт нам.</td>
+          </tr>
+          <tr>
+            <td>Двусмысленность</td>
+            <td>Писатель анализирует поступок героя. Ему кажется...</td>
+          </tr>
+          <tr>
+            <td>Неуместное употребление разговорной лексики</td>
+            <td>Автор пытается направить людей в другую колею.</td>
+          </tr>
+          <tr>
+            <td>Неуместное употребление эмоционально окрашенных слов</td>
+            <td>Астафьеву как писателю браво!</td>
+          </tr>
+          <tr>
+            <td>Неуместное употребление изобразительно-выразительных средств</td>
+            <td>Поэзия — это зеркало с живым лицом и глазами.</td>
+          </tr>
+          <tr>
+            <td>Канцелярит и речевые штампы</td>
+            <td>Отец вынес выговор сыну. / Автор ставит проблему необходимости усиления внимания.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Типичные грамматические ошибки</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Вид ошибки</th>
+            <th>Пример</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ошибочное словообразование</td>
+            <td>трудолюбимый; надсмехаться</td>
+          </tr>
+          <tr>
+            <td>Ошибочная форма существительного</td>
+            <td>не хватает время; много помидор</td>
+          </tr>
+          <tr>
+            <td>Ошибочная форма прилагательного или наречия</td>
+            <td>более интереснее; самый красивейший</td>
+          </tr>
+          <tr>
+            <td>Ошибочная форма числительного</td>
+            <td>с пятистами рублями</td>
+          </tr>
+          <tr>
+            <td>Ошибочная форма местоимения</td>
+            <td>ихние дети; не хотелось от её оторваться</td>
+          </tr>
+          <tr>
+            <td>Ошибочная форма глагола, причастия, деепричастия</td>
+            <td>они ездиют; положьте; ляжьте; пиша о жизни</td>
+          </tr>
+          <tr>
+            <td>Нарушение согласования</td>
+            <td>новая тюль; стая голубей кружились</td>
+          </tr>
+          <tr>
+            <td>Нарушение управления</td>
+            <td>согласно расписания; показать об этом</td>
+          </tr>
+          <tr>
+            <td>Нарушение связи между подлежащим и сказуемым</td>
+            <td>группа художников возражали</td>
+          </tr>
+          <tr>
+            <td>Ошибка в предложении с однородными членами</td>
+            <td>страна любила и гордилась поэтом</td>
+          </tr>
+          <tr>
+            <td>Ошибка в деепричастном обороте</td>
+            <td>читая текст, возникает чувство</td>
+          </tr>
+          <tr>
+            <td>Ошибка в причастном обороте</td>
+            <td>дорожка, покрытая проваливающимся снегом под ногами</td>
+          </tr>
+          <tr>
+            <td>Ошибка в сложном предложении</td>
+            <td>я считаю то, что автор прав</td>
+          </tr>
+          <tr>
+            <td>Смешение прямой и косвенной речи</td>
+            <td>автор сказал о себе, что я не согласен</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Ежеурочные мини-тренинги</h3>
+      <ul>
+        <li>попадёшь в точно такой же <em>случай</em> → в <em>ситуацию</em>;</li>
+        <li>автор <em>рассказывает</em> проблему → автор <em>обращается</em> к проблеме;</li>
+        <li>понадобится нашим <em>предкам</em> → нашим <em>потомкам</em>;</li>
+        <li>природа <em>играет</em> огромное значение → природа <em>имеет</em> огромное значение;</li>
+        <li>исправить лексическую ошибку → подобрать слово, соблюдая нормы литературного языка.</li>
+      </ul>
+    </section>
+
+    <section id="orthography">
+      <h2>7. Комплексная работа с орфографией и словообразованием</h2>
+      <p>
+        Орфографическое задание редко проверяет только одно правило. Например, чтобы справиться
+        с правописанием гласных и согласных в корне слова, ученику нужно уметь:
+      </p>
+      <ul>
+        <li>определять место ударения;</li>
+        <li>выделять корень слова;</li>
+        <li>квалифицировать безударную гласную: проверяемая, непроверяемая, чередующаяся;</li>
+        <li>применять соответствующее правило;</li>
+        <li>учитывать лексическое значение и словообразовательные связи.</li>
+      </ul>
+
+      <h3>Алгоритм выбора написания</h3>
+      <ol class="algorithm">
+        <li>Прочитай слово в предложении, пойми его значение.</li>
+        <li>Определи часть речи.</li>
+        <li>Поставь ударение.</li>
+        <li>Выдели морфему: корень, приставка, суффикс, окончание.</li>
+        <li>Подбери проверку или определи правило.</li>
+        <li>Запиши слово и проверь его в контексте.</li>
+      </ol>
+
+      <table>
+        <caption>Опорные орфографические зоны</caption>
+        <thead>
+          <tr>
+            <th>Орфограмма</th>
+            <th>Что важно понимать</th>
+            <th>Примеры</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Безударная гласная в корне</td>
+            <td>Проверяемое, непроверяемое, чередующееся.</td>
+            <td>вода — воды; солнце — солнышко; гарь / гореть.</td>
+          </tr>
+          <tr>
+            <td>Приставки</td>
+            <td>Неизменяемые приставки, приставки на -з / -с, пре- / при-, Ы / И после приставок, ъ / ь.</td>
+            <td>под- / над-; рас- / раз-; при- / пре-; подЫскать; адЪютант.</td>
+          </tr>
+          <tr>
+            <td>Суффиксы</td>
+            <td>Суффиксы существительных, прилагательных, глаголов, причастий, деепричастий.</td>
+            <td>-чик / -щик; -енн / -нн; -ущ / -ющ; -ащ / -ящ.</td>
+          </tr>
+          <tr>
+            <td>Окончания глаголов</td>
+            <td>Спряжение, лицо, число, время, наклонение.</td>
+            <td>строит / строит; клеим / клеите.</td>
+          </tr>
+          <tr>
+            <td>НЕ и НИ</td>
+            <td>Часть речи, слитное / раздельное написание, противительные союзы.</td>
+            <td>неправда; не правда, а ложь; далеко не красивый.</td>
+          </tr>
+          <tr>
+            <td>Н и НН</td>
+            <td>Прилагательные, причастия, наречия, существительные, суффиксы.</td>
+            <td>варёный / отваренный; ветреный / труженик; желанный.</td>
+          </tr>
+          <tr>
+            <td>О, Е, Ё после шипящих</td>
+            <td>Корень, суффикс, окончание, часть речи, ударение.</td>
+            <td>чужой; ночлег; большой; дежурить.</td>
+          </tr>
+          <tr>
+            <td>Слитное и раздельное написание</td>
+            <td>Омофоны, наречия, местоимения, союзы и союзные слова.</td>
+            <td>тоже / то же; потому / по тому; чтобы / что бы.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> значимую роль играет этимологический анализ, но нельзя переносить
+          историческое строение слова в современную морфему без учёта нынешних языковых норм.
+        </p>
+      </div>
+    </section>
+
+    <section id="text">
+      <h2>8. Работа с текстом</h2>
+      <p>
+        Текстоцентризм — один из ключевых принципов обучения русскому языку. Языковые средства нужно
+        рассматривать не изолированно, а в связи с задачей порождения и анализа текста.
+      </p>
+
+      <table>
+        <caption>Этапы работы с текстом</caption>
+        <thead>
+          <tr>
+            <th>Этап</th>
+            <th>Задача</th>
+            <th>Действия учащихся</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Предтекстовый</td>
+            <td>Пробудить прогнозирование содержания.</td>
+            <td>
+              Читать заголовок, рассматривать иллюстрации, предполагать тему,
+              основную мысль, тип речи.
+            </td>
+          </tr>
+          <tr>
+            <td>Текстовый</td>
+            <td>Обеспечить понимание с разной глубиной.</td>
+            <td>
+              Читать с пониманием основного содержания, полным пониманием
+              или выборочным поиском информации.
+            </td>
+          </tr>
+          <tr>
+            <td>Проверка понимания</td>
+            <td>Осуществить контроль полноты и адекватности понимания.</td>
+            <td>
+              Отвечать на вопросы, выбирать заголовок, отмечать «+ / −»,
+              рисовать схему, пересказывать.
+            </td>
+          </tr>
+          <tr>
+            <td>Информационная переработка</td>
+            <td>Присвоить содержание текста.</td>
+            <td>
+              Членить на смысловые части, составлять план, искать ключевые слова,
+              заполнять таблицу, анализировать средства выразительности.
+            </td>
+          </tr>
+          <tr>
+            <td>Порождение высказывания</td>
+            <td>Создать собственное устное или письменное сообщение.</td>
+            <td>
+              Формулировать главную мысль, комментировать текст, вести дискуссию,
+              писать сочинение, аннотацию, отзыв.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>Схема: работа с текстом</h3>
+          <svg class="scheme-svg" viewBox="0 0 900 170" role="img" aria-label="Схема этапов работы с текстом">
+            <rect x="20" y="55" width="140" height="60"></rect>
+            <text x="90" y="80" text-anchor="middle">прогноз</text>
+            <text x="90" y="98" text-anchor="middle" class="small">заголовок, тема</text>
+
+            <line x1="160" y1="85" x2="200" y2="85"></line>
+            <polygon points="200,85 190,80 190,90"></polygon>
+
+            <rect x="205" y="55" width="140" height="60"></rect>
+            <text x="275" y="80" text-anchor="middle">чтение</text>
+            <text x="275" y="98" text-anchor="middle" class="small">понимание</text>
+
+            <line x1="345" y1="85" x2="385" y2="85"></line>
+            <polygon points="385,85 375,80 375,90"></polygon>
+
+            <rect x="390" y="55" width="140" height="60"></rect>
+            <text x="460" y="80" text-anchor="middle">проверка</text>
+            <text x="460" y="98" text-anchor="middle" class="small">вопросы, схема</text>
+
+            <line x1="530" y1="85" x2="570" y2="85"></line>
+            <polygon points="570,85 560,80 560,90"></polygon>
+
+            <rect x="575" y="55" width="140" height="60"></rect>
+            <text x="645" y="80" text-anchor="middle">переработка</text>
+            <text x="645" y="98" text-anchor="middle" class="small">план, таблица</text>
+
+            <line x1="715" y1="85" x2="755" y2="85"></line>
+            <polygon points="755,85 745,80 745,90"></polygon>
+
+            <rect x="760" y="55" width="120" height="60"></rect>
+            <text x="820" y="80" text-anchor="middle">высказывание</text>
+            <text x="820" y="98" text-anchor="middle" class="small">текст ученика</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический акцент:</strong> ученик должен не просто понять текст,
+          а присвоить его содержание: пересказать, схематизировать, оценить, использовать
+          в собственном высказывании.
+        </p>
+      </div>
+    </section>
+
+    <section id="essay">
+      <h2>9. Алгоритм сочинения-рассуждения</h2>
+      <p>
+        Для обучающихся с минимальной подготовкой сочинение нужно разбирать поэлементно.
+        Ученик должен понимать не только что писать, но и как проверять каждый фрагмент.
+      </p>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>Схема: конструкция сочинения</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 300" role="img" aria-label="Схема структуры сочинения-рассуждения">
+            <rect x="230" y="20" width="300" height="45"></rect>
+            <text x="380" y="48" text-anchor="middle" class="bold">проблема текста</text>
+
+            <line x1="380" y1="65" x2="380" y2="95"></line>
+            <polygon points="380,95 375,85 385,85"></polygon>
+
+            <rect x="180" y="100" width="400" height="45"></rect>
+            <text x="380" y="128" text-anchor="middle" class="bold">комментарий: примеры и связи</text>
+
+            <line x1="380" y1="145" x2="380" y2="175"></line>
+            <polygon points="380,175 375,165 385,165"></polygon>
+
+            <rect x="230" y="180" width="300" height="45"></rect>
+            <text x="380" y="208" text-anchor="middle" class="bold">позиция автора</text>
+
+            <line x1="380" y1="225" x2="380" y2="255"></line>
+            <polygon points="380,255 375,245 385,245"></polygon>
+
+            <rect x="180" y="260" width="400" height="35"></rect>
+            <text x="380" y="283" text-anchor="middle" class="bold">аргумент и вывод</text>
+          </svg>
+        </article>
+      </div>
+
+      <h3>Шаблон формулирования и комментирования проблемы</h3>
+      <div class="template">1. Обозначим проблему исходного текста.
+
+«________________________?» — вот главный вопрос, на который ищет ответ ________________________, рассуждая о ________________________.
+
+2. Начинаем комментировать проблему.
+
+Традиционно считается, что ________________________. Автор не пытается оспорить данное утверждение, прямо говоря об этом в предложении ________: «________________________». Но ________________________. Справедливость своей мысли он подтверждает словами из предложения ________. ________________________ (раскройте смысл приведённых слов).</div>
+
+      <h3>Способы выражения связи между примерами-иллюстрациями</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Связь</th>
+            <th>Вопрос</th>
+            <th>Язык сочинения</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Детализация</td>
+            <td>Можно ли привести подробности?</td>
+            <td>... так, например; ... укажем детали</td>
+          </tr>
+          <tr>
+            <td>Следствие</td>
+            <td>Из чего это следует?</td>
+            <td>... вот почему</td>
+          </tr>
+          <tr>
+            <td>Подтверждение</td>
+            <td>Как это подтверждается автором?</td>
+            <td>... в подтверждение этих мыслей</td>
+          </tr>
+          <tr>
+            <td>Объяснение</td>
+            <td>Почему? Чем это объяснить?</td>
+            <td>... автор объясняет это тем, что</td>
+          </tr>
+          <tr>
+            <td>Определение</td>
+            <td>Что обозначает это слово?</td>
+            <td>... это слово автор понимает по-своему</td>
+          </tr>
+          <tr>
+            <td>Аналогия</td>
+            <td>На что это похоже?</td>
+            <td>... как и ...; здесь прослеживается</td>
+          </tr>
+          <tr>
+            <td>Выделение</td>
+            <td>Что здесь главное?</td>
+            <td>... автор фиксирует внимание</td>
+          </tr>
+          <tr>
+            <td>Сопоставление / противопоставление</td>
+            <td>С чем сравнивается? Чему противопоставлено?</td>
+            <td>... сравним; автор противопоставляет</td>
+          </tr>
+          <tr>
+            <td>Уступка</td>
+            <td>Что происходит вопреки обстоятельствам?</td>
+            <td>... хотя ..., но ...</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Самопроверка сочинения</h3>
+      <ul class="checklist" id="essayChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">Проблема сформулирована как вопрос или тезис, а не как пересказ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Комментарий содержит не менее двух примеров-иллюстраций из текста.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Между примерами показана логическая связь.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Позиция автора понятна и не подменена мнением ученика.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Есть собственный аргумент: литературный, исторический, жизненный, культурный.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Вывод логично продолжает рассуждение, а не повторяет вступление.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Нет речевых штампов, канцелярита, тавтологии и плеоназмов.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Текст проверен на орфографию, пунктуацию и грамматические нормы.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Важно различать:</strong> пересказ — это что делают герои;
+          комментарий — это что делает автор.
+        </p>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <h2>10. Формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику понять,
+        насколько успешно идёт сам учебный процесс, а не только зафиксировать итоговый результат.
+      </p>
+
+      <h3>Принципы</h3>
+      <ul>
+        <li>Оценивание ученика относительно его самого, а не относительно других.</li>
+        <li>Проверка развития навыков, а не приписывание способностей.</li>
+        <li>Быстрая и оперативная обратная связь.</li>
+        <li>Поиск лучших учебных достижений, а не типичных ошибок.</li>
+        <li>Открытость и понятность критериев.</li>
+        <li>Регулярность: оценивание встроено в урок, а не только в контрольную.</li>
+        <li>Участие ученика в формулировании критериев и самооценке.</li>
+      </ul>
+
+      <table>
+        <caption>Виды оценивания</caption>
+        <thead>
+          <tr>
+            <th>Вид</th>
+            <th>Когда проводится</th>
+            <th>Цель</th>
+            <th>Инструменты</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Предварительное</td>
+            <td>В начале года или перед новой темой.</td>
+            <td>
+              Выяснить уровень готовности, создать мотивацию, согласовать цели и критерии.
+            </td>
+            <td>
+              Беседа, диагностирующая работа, обсуждение критериев, анализ старого текста.
+            </td>
+          </tr>
+          <tr>
+            <td>Текущее</td>
+            <td>В процессе обучения.</td>
+            <td>
+              Констатировать достижения, развивать самостоятельность, корректировать процесс.
+            </td>
+            <td>
+              Тест, анализ ситуации, решение проблем, самооценка, оценочные карты, портфолио.
+            </td>
+          </tr>
+          <tr>
+            <td>Промежуточное</td>
+            <td>После большой темы или части курса.</td>
+            <td>
+              Проверить соответствие результата требованиям и довести до нужного уровня.
+            </td>
+            <td>
+              Опорный конспект, схема, дидактическая игра, создание текста, комбинированная работа.
+            </td>
+          </tr>
+          <tr>
+            <td>Итоговое</td>
+            <td>После изучения курса или его части.</td>
+            <td>
+              Зафиксировать уровень освоения знаний и умений.
+            </td>
+            <td>
+              Дискуссия, итоговая проверочная работа, защита сочинения, анализ ошибок.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило, приводит свой пример и исправляет текст.
+        </p>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>11. Чек-лист учителя</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля обучающихся
+        рискует не преодолеть минимальный порог. Пункты можно отмечать прямо на странице.
+        Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">Проведена диагностика: читательская грамотность, самоорганизация, теоретические знания, предметные пробелы.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Подготовлены индивидуальные или групповые задания для ликвидации пробелов.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">На уроках постоянно используется вопрос «Как ты это узнал?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Ученики учатся работать с параграфом учебника: термин, пример, признак, исключение, применение.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Орфография и пунктуация отрабатываются не изолированно, а в связи с текстом.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Есть системная словарная работа: паронимы, фразеологизмы, лексическая сочетаемость, синонимы, антонимы.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Отрабатываются морфемный и словообразовательный анализ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Ученики умеют находить грамматические основы, границы частей сложного предложения, союзы и союзные слова.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Ученики понимают разницу между пересказом и комментарием.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Сочинение разбирается поэлементно: проблема, комментарий, позиция автора, связь примеров, аргумент, вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Ученики знают критерии оценивания и умеют самопроверять текст.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Работа над ошибками включает определение типа ошибки, правило, свой пример и исправление.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Подготовка к экзамену не подменяет обучение русскому языку как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">Есть единый речевой режим: нормы языка поддерживаются не только на уроках русского языка.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>12. О проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>Статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей русского языка, методистов,
+            классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется текстоцентризму, комплексному подходу к нормам языка,
+            работе с учебником, орфографическим и пунктуационным умениям, а также поэлементной
+            подготовке сочинения.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Актуальность</h3>
+          <p>
+            Основой служат методические рекомендации 2023 года. Формат экзаменационных заданий
+            может изменяться, поэтому перед практическим использованием нужно сверять
+            нумерацию заданий и критерии с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит рекламы
+            и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="support-card">
+        <h2>Поддержать проект</h2>
+
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>Телефон для перевода:</strong></span>
+          <a class="phone" href="tel:89202275676">8-920-227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">Копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>Экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по русскому языку • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "8-920-227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("Номер скопирован в буфер обмена.");
+        } else {
+          showToast("Не удалось скопировать. Номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("Не удалось скопировать. Номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("Номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
